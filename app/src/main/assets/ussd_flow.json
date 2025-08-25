@@ -1,0 +1,13 @@
+{
+  "action": "ussd",
+  "code": "*140*10*0798758128#",
+  "steps": [
+    { "reply": "1", "description": "Main menu → Send Money" },
+    { "reply": "1", "description": "Sub-menu → Mobile Money" },
+    { "reply": "0700123456", "description": "Enter recipient phone number" },
+    { "reply": "100", "description": "Enter amount" },
+    { "reply": "", "description": "Confirm transaction" },
+    { "reply": "1", "description": "Enter PIN confirmation" },
+    { "reply": "", "description": "Final OK" }
+  ]
+}
